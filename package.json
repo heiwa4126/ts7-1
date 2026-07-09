@@ -1,0 +1,31 @@
+{
+	"name": "@heiwa4126/ts7-1",
+	"version": "1.0.0",
+	"description": "Typescript 7 example",
+	"keywords": [
+		"example",
+		"typescript"
+	],
+	"license": "MIT",
+	"author": "heiwa4126 <heiwa4126@gmail.com>",
+	"files": [
+		"dist/**/*.js",
+		"dist/**/*.d.ts",
+		"!dist/**/*.map"
+	],
+	"type": "module",
+	"main": "dist/index.js",
+	"types": "./dist/index.d.ts",
+	"scripts": {
+		"build": "tsc",
+		"watch": "tsc --watch",
+		"main": "node ./dist/main.js",
+		"format": "oxfmt",
+		"lint": "oxlint",
+		"check": "oxfmt && oxlint --fix"
+	},
+	"devDependencies": {
+		"typescript": "^7.0.2"
+	},
+	"packageManager": "pnpm@10.33.4"
+}
