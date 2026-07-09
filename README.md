@@ -20,8 +20,9 @@ pnpm build
 node dist/main.js
 
 # パッケージング
-pnpm run build:no_map
 pnpm pack
 ```
 
 パッケージすると `src/lib/greet.ts` の `greet()` が index 経由でエクスポートされるはず。
+
+今回は publish まではやらない。
