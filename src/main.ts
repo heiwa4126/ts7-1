@@ -1,6 +1,8 @@
+// just for test main
+
 import { greet } from "./index.js";
 
-export function main() {
+function main() {
 	console.log(greet("TS7"));
 }
 

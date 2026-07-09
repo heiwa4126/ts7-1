@@ -11,14 +11,17 @@
 	"files": [
 		"dist/**/*.js",
 		"dist/**/*.d.ts",
-		"!dist/**/*.map"
+		"!dist/**/*.map",
+		"!dist/**/main.*"
 	],
 	"type": "module",
 	"main": "dist/index.js",
-	"types": "./dist/index.d.ts",
+	"types": "dist/index.d.ts",
 	"scripts": {
 		"build": "tsc",
 		"watch": "tsc --watch",
+		"prebuild": "rm -rf dist",
+		"build:no_map": "rm -rf dist && tsc --sourceMap false --declarationMap false",
 		"main": "node ./dist/main.js",
 		"format": "oxfmt",
 		"lint": "oxlint",
